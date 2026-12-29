@@ -1,0 +1,25 @@
+.titulo {
+  margin-bottom: 24px;
+  color: var(--titulo);
+}
+
+/* Celular: 1 coluna */
+.lista {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+/* Tablet: 2 colunas */
+@media (min-width: 600px) {
+  .lista {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* PC: 4 colunas */
+@media (min-width: 1024px) {
+  .lista {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

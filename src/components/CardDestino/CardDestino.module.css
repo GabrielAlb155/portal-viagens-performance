@@ -1,0 +1,24 @@
+.card {
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--cartao);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.imagem {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 5 / 3;
+  object-fit: cover;
+}
+
+.conteudo {
+  padding: 16px;
+}
+
+.conteudo h2 {
+  margin-bottom: 8px;
+  font-size: 1.15rem;
+  color: var(--titulo);
+}

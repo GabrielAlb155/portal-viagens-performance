@@ -1,0 +1,31 @@
+:root {
+  --fundo: #f4f7f9;
+  --texto: #222;
+  --titulo: #0b4f6c;
+  --cartao: #fff;
+}
+
+:root[data-tema="escuro"] {
+  --fundo: #121212;
+  --texto: #f1f1f1;
+  --titulo: #7fd0ee;
+  --cartao: #1f2937;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  background: var(--fundo);
+  color: var(--texto);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
